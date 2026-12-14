@@ -4,7 +4,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/vvce24cseaiml00211-glitch/calci.git'
+                git branch: 'main',
+                    url: 'https://github.com/vvce24cseaiml00211-glitch/calci.git'
             }
         }
 
